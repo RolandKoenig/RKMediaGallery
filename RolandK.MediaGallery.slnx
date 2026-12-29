@@ -1,0 +1,16 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="ARM" />
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="src/RolandK.MediaGallery.ExceptionViewer/RolandK.MediaGallery.ExceptionViewer.csproj" />
+  <Project Path="src/RolandK.MediaGallery.PictureConvertUtility/RolandK.MediaGallery.PictureConvertUtility.csproj" />
+  <Project Path="src/RolandK.MediaGallery.Tests/RolandK.MediaGallery.Tests.csproj" />
+  <Project Path="src/RolandK.MediaGallery.WindowsApp/RolandK.MediaGallery.WindowsApp.wapproj" Type="c7167f0d-bc9f-4e6e-afe1-012c56b48db5">
+    <Deploy />
+  </Project>
+  <Project Path="src/RolandK.MediaGallery/RolandK.MediaGallery.csproj" />
+</Solution>

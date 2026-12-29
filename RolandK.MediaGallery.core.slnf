@@ -1,0 +1,11 @@
+{
+  "solution": {
+    "path": "RolandK.MediaGallery.slnx",
+    "projects": [
+      "src\\RolandK.MediaGallery.ExceptionViewer\\RolandK.MediaGallery.ExceptionViewer.csproj",
+      "src\\RolandK.MediaGallery.PictureConvertUtility\\RolandK.MediaGallery.PictureConvertUtility.csproj",
+      "src\\RolandK.MediaGallery.Tests\\RolandK.MediaGallery.Tests.csproj",
+      "src\\RolandK.MediaGallery\\RolandK.MediaGallery.csproj"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:local="clr-namespace:RolandK.MediaGallery.Views"
+             xmlns:localUtil="clr-namespace:RolandK.MediaGallery.Views.Navigation"
+             xmlns:localBehaviors="clr-namespace:RolandK.MediaGallery.Behaviors"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="RolandK.MediaGallery.Views.NavigationView"
+             d:DataContext="{x:Static local:NavigationViewModel.EmptyViewModel}">
+    <ScrollViewer x:Name="CtrlScrollViewer" 
+                  HorizontalScrollBarVisibility="Visible"
+                  VerticalScrollBarVisibility="Hidden"
+                  Offset="{Binding Path=ScrollOffset, Mode=TwoWay}"
+                  localBehaviors:HorizontalScrollByPointerWheelBehavior.IsHorizontalScrollByPointerWheelEnabled="True">
+        <ItemsControl ItemsSource="{Binding Path=Subdirectories}">
+            <ItemsControl.ItemsPanel>
+                <ItemsPanelTemplate>
+                    <WrapPanel Orientation="Vertical" 
+                               MaxHeight="{Binding Path=ViewMaxHeight}"
+                               VerticalAlignment="Center" />
+                </ItemsPanelTemplate>
+            </ItemsControl.ItemsPanel>
+            <ItemsControl.ItemTemplate>
+                <DataTemplate DataType="{x:Type localUtil:ThumbnailButtonViewModel}">
+                    <localUtil:ThumbnailButtonView />
+                </DataTemplate>
+            </ItemsControl.ItemTemplate>
+        </ItemsControl>
+    </ScrollViewer>
+</UserControl>
