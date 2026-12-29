@@ -1,6 +1,6 @@
 # Common cleanup
-dotnet clean "../RKMediaGallery.core.slnf"
+dotnet clean "../RolandK.MediaGallery.core.slnf"
 
 # Build and test
-dotnet build -c Debug "../RKMediaGallery.core.slnf"
-dotnet test -c Debug "../RKMediaGallery.core.slnf"
+dotnet build -c Debug "../RolandK.MediaGallery.core.slnf"
+dotnet test -c Debug "../RolandK.MediaGallery.core.slnf"

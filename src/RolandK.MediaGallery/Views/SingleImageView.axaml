@@ -1,0 +1,38 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:paz="using:Avalonia.Controls.PanAndZoom"
+             xmlns:local="clr-namespace:RolandK.MediaGallery.Views"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="RolandK.MediaGallery.Views.SingleImageView"
+             d:DataContext="{x:Static local:SingleImageViewModel.EmptyViewModel}"
+             UseLayoutRounding="True">
+    <ScrollViewer VerticalScrollBarVisibility="Auto"
+                  HorizontalScrollBarVisibility="Auto">
+        <paz:ZoomBorder Stretch="None" 
+                        ZoomSpeed="1.2"
+                        Background="Transparent" 
+                        ClipToBounds="True" 
+                        Focusable="True"
+                        EnableZoom="True"
+                        EnablePan="True"
+                        PanButton="Left"
+                        EnableGestureTranslation="True"
+                        EnableGestureZoom="True"
+                        EnableConstrains="False"
+                        VerticalAlignment="Stretch"
+                        HorizontalAlignment="Stretch">
+            <Canvas Background="Transparent" 
+                    Width="{Binding Path=ScreenWidth}" 
+                    Height="{Binding Path=ScreenHeight}">
+                <Image Canvas.Left="0"
+                       Canvas.Top="0"
+                       Source="{Binding Path=Bitmap}"
+                       Stretch="Uniform" 
+                       Width="{Binding Path=ScreenWidth}" 
+                       Height="{Binding Path=ScreenHeight}"/>
+            </Canvas>
+        </paz:ZoomBorder>  
+    </ScrollViewer>
+</UserControl>
