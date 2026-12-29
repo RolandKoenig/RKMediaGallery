@@ -11,7 +11,7 @@
         <PackageReference Include="Avalonia" Version="12.2.2" />
         <PackageReference Include="PanAndZoom" Version="12.2.0" />
         <PackageReference Include="Avalonia.Desktop" Version="12.2.2" />
-        <PackageReference Include="Avalonia.Svg.Skia" Version="11.3.0" />
+        <PackageReference Include="Svg.Controls.Skia.Avalonia" Version="12.2.0.2" />
         <PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.2" />
         <PackageReference Include="Avalonia.Fonts.Inter" Version="12.2.2" />
         <PackageReference Include="AvaloniaUI.DiagnosticsSupport" Version="2.2.3">
@@ -23,8 +23,8 @@
         <PackageReference Include="RolandK.AvaloniaExtensions.DependencyInjection" Version="12.1.1" />
         <PackageReference Include="RolandK.AvaloniaExtensions.ExceptionHandling" Version="12.1.1" />
         <PackageReference Include="RolandK.InProcessMessaging" Version="1.0.3" />
-        <PackageReference Include="Projektanker.Icons.Avalonia" Version="9.6.2" />
-        <PackageReference Include="Projektanker.Icons.Avalonia.FontAwesome" Version="9.6.2" />
+        <PackageReference Include="Optris.Icons.Avalonia" Version="12.2.1" />
+        <PackageReference Include="Optris.Icons.Avalonia.FontAwesome" Version="12.2.1" />
     </ItemGroup>
     
     <ItemGroup>

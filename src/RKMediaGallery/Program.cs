@@ -1,8 +1,7 @@
 ﻿using Avalonia;
-using System;
 using Microsoft.Extensions.DependencyInjection;
-using Projektanker.Icons.Avalonia;
-using Projektanker.Icons.Avalonia.FontAwesome;
+using Optris.Icons.Avalonia;
+using Optris.Icons.Avalonia.FontAwesome;
 using RKMediaGallery.Services;
 using RKMediaGallery.Services.RecentlyOpened;
 using RKMediaGallery.Views;
